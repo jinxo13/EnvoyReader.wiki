@@ -24,7 +24,7 @@ Envoy source data only updates every 15 minutes
 
 **Fields**
 - active_power
-- active_power_mnax (for the day)
+- active_power_max (for the day)
 - comminucating (1=true)
 - operating (1=true)
 - producing (1=true)
