@@ -17,7 +17,7 @@ Welcome to the EnvoyReader wiki!
 - voltage
 
 ### Inverter data every 5 minutes
-This only updates every 15 minutes
+Envoy source data only updates every 15 minutes
 
 **Tags**
 - **device**: each inverter serial number
